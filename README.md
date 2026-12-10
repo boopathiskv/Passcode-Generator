@@ -45,9 +45,16 @@ No installation required.
 - CSS3
 - Vanilla JavaScript ES6+
 
-## 👤 Author
+## 👨‍💻 Author
 
-Boopathi Subramanian
+**Boopathi Subramanian**
+
+- 💼 Role: Software Engineer
+- 📍 Location: Bengaluru, India
+- 🔗 GitHub: [@boopathiskv](https://github.com/boopathiskv/SecureVault)
+- 💬 LinkedIn: [linkedin.com/in/boopathiskv](https://linkedin.com/in/boopathiskv)
+
+---
 
 ## 📜 Disclaimer
 
